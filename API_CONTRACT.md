@@ -7,7 +7,7 @@ Who can call it: A logged-in student
 Header: Authorization: Bearer <token>
 
 Request body:
-{"joinCode":"CLASS123"}
+{"joinCode":"ABC123"}
 
 Success (200):
 {"sessionId":"sess_001"}
